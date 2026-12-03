@@ -11,6 +11,7 @@ import participantMissionRoutes from "./participant-mission.routes.js";
 import settingRoutes from "./setting.routes.js";
 import referralRoutes from "./referral.routes.js";
 import adminReferralRoutes from "./admin-referral.routes.js";
+import certificateRoutes from "./certificate.routes.js";
 
 const router = Router();
 
@@ -26,5 +27,6 @@ router.use("/missions", participantMissionRoutes);
 router.use("/settings", settingRoutes);
 router.use("/referrals", referralRoutes);
 router.use("/admin/referrals", adminReferralRoutes);
+router.use("/certificates", certificateRoutes);
 
 export default router;
